@@ -5,6 +5,14 @@ School of Information and Communication Engineering, Beijing University of Posts
 
 > Efficient feature extraction · Adaptive multimodal sensing · Air-ground collaboration
 
+<p align="center">
+  <a href="figures/challenges-concept.pdf">
+    <img src="assets/challenges-cover.png" alt="Conceptual overview of limited detection coverage, limited information content, and lack of flexibility, with their corresponding research directions" width="100%">
+  </a>
+</p>
+
+<p align="center"><em>Conceptual challenge overview (development version).</em> <a href="figures/challenges-concept.pdf">View PDF</a></p>
+
 [Overview](#overview) · [Challenges](#challenges) · [Research directions](#research-directions) · [Figure downloads](#figure-downloads) · [Citation](#citation)
 
 ## Overview
@@ -97,10 +105,11 @@ Updated observations inform subsequent scheduling decisions, connecting continuo
 
 ## Figure downloads
 
-All 12 files from the original figure collection are included in `figures/`, with their original filenames. PNG previews rendered from the PDFs are provided in `assets/` for display on GitHub.
+All 12 files from the original figure collection are included in `figures/`, with their original filenames. An additional PDF preserves the development-version conceptual overview used as the README cover. PNG previews rendered from the PDFs are provided in `assets/` for display on GitHub.
 
 | Illustration | PDF | Editable PowerPoint |
 | --- | --- | --- |
+| Conceptual challenge overview (cover; development version) | [challenges-concept.pdf](figures/challenges-concept.pdf) | — |
 | Overall sensing scenario | [overall.pdf](figures/overall.pdf) | [overall.pptx](figures/overall.pptx) |
 | Challenges and their underlying constraints | [challenges.pdf](figures/challenges.pdf) | [challenges.pptx](figures/challenges.pptx) |
 | Efficient feature extraction and integrated detection | [1.pdf](figures/1.pdf) | [1.pptx](figures/1.pptx) |
@@ -111,8 +120,8 @@ All 12 files from the original figure collection are included in `figures/`, wit
 ```text
 Passive-Wireless-Detection/
 ├── README.md
-├── assets/          # Six PNG previews used in this README
-└── figures/         # Six PDF figures and six editable PPTX sources
+├── assets/          # Seven PNG previews, including the conceptual cover
+└── figures/         # Six original PDF/PPTX pairs and the conceptual cover PDF
 ```
 
 Open the PDF files for detailed viewing and the PPTX files to inspect or edit the original diagrams.
