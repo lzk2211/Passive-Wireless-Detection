@@ -41,7 +41,7 @@ The paper connects detection coverage, information content, and sensing flexibil
 | **Limited information content** | RF observations alone do not consistently provide all the appearance, range, and motion information required by a task. Additional modalities can also introduce redundancy and unreliable evidence. | Task-driven modality selection, synchronization, and reliability-aware fusion. |
 | **Lack of flexibility** | Fixed node locations and antenna orientations leave spatial blind spots. Aerial movement changes both sensing geometry and network conditions. | Closed-loop air-ground coordination of node movement, topology, and information exchange. |
 
-![Three challenges in passive wireless UAV detection: limited coverage, limited information content, and lack of flexibility](assets/challenges.png)
+![Three challenges in passive wireless UAV detection: limited coverage, limited information content, and lack of flexibility](assets/challenges.png?v=1e1066fd)
 
 [View PDF](figures/challenges.pdf) · [Download editable PowerPoint](figures/challenges.pptx)
 
@@ -57,7 +57,7 @@ Wider effective coverage requires more useful information to be recovered from t
 
 The intended benefit is more reliable use of weak RF evidence within an affordable computation budget.
 
-![Efficient RF feature extraction combining covariance enhancement, DoA estimation, and spectrogram-specific recognition](assets/efficient-feature-extraction.png)
+![Efficient RF feature extraction combining covariance enhancement, DoA estimation, and spectrogram-specific recognition](assets/efficient-feature-extraction.png?v=6d44b33d)
 
 [View PDF](figures/1.pdf) · [Download editable PowerPoint](figures/1.pptx)
 
@@ -99,11 +99,13 @@ Four mechanisms are considered:
 
 Updated observations inform subsequent scheduling decisions, connecting continuous ground monitoring with agile aerial assistance.
 
-![Three-dimensional layered air-ground sensing network with aerial scheduling, synchronization, information fusion, and semantic exchange](assets/air-ground-collaboration.png)
+![Three-dimensional layered air-ground sensing network with aerial scheduling, synchronization, information fusion, and semantic exchange](assets/air-ground-collaboration.png?v=325fcb0a)
 
 [View PDF](figures/4.pdf) · [Download editable PowerPoint](figures/4.pptx)
 
 ## Figure downloads
+
+**Figure revision — October 21, 2026:** The challenge overview, efficient feature-extraction framework, and air-ground collaborative sensing figures have been refreshed, together with their PDF/PPTX sources and inline previews.
 
 All 12 files from the original figure collection are included in `figures/`, with their original filenames. An additional PDF preserves the development-version conceptual overview used as the README cover. PNG previews rendered from the PDFs are provided in `assets/` for display on GitHub.
 
